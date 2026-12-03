@@ -839,9 +839,9 @@ export const tourismData = {
     ],
     statistics: {
         totalTours: 40,
-        happyCustomers: "2K+",
+        happyCustomers: "15K+",
         countries: 1,
-        yearsExperience: 12
+        yearsExperience: 20
     },
     gallery: [
         {
@@ -849,42 +849,84 @@ export const tourismData = {
             title: "Ramanathaswamy Temple",
             location: "Rameswaram",
             image: ramanathaswamyTemple,
-            category: "Temple"
+            category: "Heritage"
         },
         {
             id: 2,
-            title: "Pamban Bridge",
-            location: "Pamban Island",
+            title: "Pamban Sea Bridge",
+            location: "Pamban Island, Rameswaram",
             image: pambanBridge,
-            category: "Landmark"
+            category: "Heritage"
         },
         {
             id: 3,
-            title: "Dhanushkodi Beach",
-            location: "Dhanushkodi",
+            title: "Dhanushkodi Ghost Town & Shore",
+            location: "Dhanushkodi, Rameswaram",
             image: dhanushkodiBeach,
-            category: "Beach"
+            category: "Beaches"
         },
         {
             id: 4,
-            title: "Gulf of Mannar",
-            location: "Mandapam",
-            image: gulfOfMannarMarinePark,
-            category: "Marine"
+            title: "Agnitheertham Holy Coast",
+            location: "Rameswaram",
+            image: agniTheertham,
+            category: "Heritage"
         },
         {
             id: 5,
-            title: "Agnitheertham Beach",
-            location: "Rameswaram",
-            image: agniTheertham,
-            category: "Beach"
+            title: "Kothandaramar Temple",
+            location: "Dhanushkodi Road, Rameswaram",
+            image: kothandaramarTemple,
+            category: "Heritage"
         },
         {
             id: 6,
-            title: "Erwadi Dargah",
-            location: "Erwadi",
-            image: ervadiDargahTemple,
+            title: "APJ Abdul Kalam Memorial",
+            location: "Peikarumbu, Rameswaram",
+            image: apjAbdulKalamMemorial,
             category: "Heritage"
+        },
+        {
+            id: 7,
+            title: "Villoondi Theertham",
+            location: "Rameswaram",
+            image: villoondiTheertham,
+            category: "Beaches"
+        },
+        {
+            id: 8,
+            title: "Gulf of Mannar Marine Park",
+            location: "Mandapam, Rameswaram",
+            image: gulfOfMannarMarinePark,
+            category: "Cruise & Marine"
+        },
+        {
+            id: 9,
+            title: "Kurusadi Island Boating",
+            location: "Kunthukal, Rameswaram",
+            image: kunthukalToKurusadiBoating,
+            category: "Cruise & Marine"
+        },
+        {
+            id: 10,
+            title: "South Indian Coastal Cuisine",
+            location: "Rameswaram Dining",
+            image: "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=1200&q=80",
+            category: "Food"
+        },
+        {
+            id: 11,
+            title: "Island Beachfront Resort",
+            location: "Rameswaram Stay",
+            image: "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=1200&q=80",
+            category: "Accommodation"
+        },
+        {
+            id: 12,
+            title: "Pilgrim & Luxury Suites",
+            location: "Rameswaram Hotels",
+            image: "https://images.unsplash.com/photo-1631048730670-ff5cd0d08f15?auto=format&fit=crop&w=1200&q=80",
+            category: "Accommodation"
         }
     ],
     packages: [
@@ -938,6 +980,56 @@ export const tourismData = {
                 "Photography Package"
             ],
             popular: false
+        }
+    ],
+    services: [
+        {
+            id: 1,
+            icon: "✈️",
+            tag: "Domestic & International",
+            title: "Flight Ticket Booking",
+            description: "Best-fare domestic and international flight reservations with flexible rescheduling and 24/7 itinerary support.",
+            highlights: ["Lowest Airfares", "Group Bookings", "24/7 Support"]
+        },
+        {
+            id: 2,
+            icon: "🛂",
+            tag: "Documentation Desk",
+            title: "Visa & Passport Apply",
+            description: "End-to-end assistance for fresh passport applications, renewals, and tourist/business visa processing.",
+            highlights: ["Tourist & Visit Visas", "Passport Assistance", "Document Check"]
+        },
+        {
+            id: 3,
+            icon: "🛡️",
+            tag: "Peace of Mind",
+            title: "Travel Insurance",
+            description: "Comprehensive domestic and international travel coverage for medical emergencies, baggage loss, and trip delays.",
+            highlights: ["Medical Cover", "Trip Protection", "Instant Policy"]
+        },
+        {
+            id: 4,
+            icon: "🚢",
+            tag: "Luxury Voyages",
+            title: "Cruise Booking",
+            description: "Curated ocean and coastal cruise holidays with cabin selection, dining packages, and shore excursions.",
+            highlights: ["Ocean Cruises", "Family Cabins", "All-Inclusive Dining"]
+        },
+        {
+            id: 5,
+            icon: "🏨",
+            tag: "Verified Stays",
+            title: "Hotel & Resort Booking",
+            description: "Handpicked pilgrimage lodges, beachside resorts, and luxury hotels tailored to your budget and comfort.",
+            highlights: ["Beach Resorts", "Pilgrim Stays", "Best Price Guarantee"]
+        },
+        {
+            id: 6,
+            icon: "🚐",
+            tag: "Custom Journeys",
+            title: "Tours & Travels",
+            description: "Complete holiday planning, AC cab rentals, temple circuits, and corporate or family group tours.",
+            highlights: ["AC Fleet Rentals", "Custom Itineraries", "Expert Guides"]
         }
     ],
     destinations: [
