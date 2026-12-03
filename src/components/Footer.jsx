@@ -16,8 +16,8 @@ function Footer() {
                 <span className="brand-tag">Ramanathapuram & Rameswaram</span>
               </div>
             </div>
-            <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem', maxWidth: '360px' }}>
-              Explore the divine land of temples, 22 sacred Theerthams, pristine beaches, and coastal heritage across Ramanathapuram district.
+            <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem', maxWidth: '380px' }}>
+              Arasi Air Travels (Uchippuli, Ramanathapuram) — trusted Rameswaram tourism, Pamban Bridge &amp; temple tours, flight tickets, visa &amp; passport, travel insurance, cruises, and hotel bookings.
             </p>
           </div>
 
